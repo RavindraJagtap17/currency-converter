@@ -51,3 +51,8 @@ https://open.er-api.com
 - Add more currencies
 - Better animations
 - Dark/Light mode
+
+
+  ## 🌐 Live Demo
+
+[Click here to open the project](https://ravindrajagtap17.github.io/currency-converter/)
